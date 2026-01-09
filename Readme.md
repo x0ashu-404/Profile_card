@@ -17,7 +17,7 @@ This project represents a simple, professional UI component that displays basic 
 - Boxicons (CDN)
 
 ## Live Demo
-Will be added using GitHub Pages.
+https://x0ashu-404.github.io/Profile_card/
 
 ## Purpose of the Project
 This project was created as a beginner-friendly frontend project to practice:
